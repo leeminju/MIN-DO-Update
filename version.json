@@ -1,0 +1,6 @@
+{
+  "version": "1.7.5",
+  "download_url": "https://github.com/leeminju/MIN-DO/releases/download/v1.7.5/MINDO.exe",
+  "release_notes": "백업 및 복구 기능 추가, 개별 삭제 및 전체 삭제 기능 개선",
+  "mandatory": false
+}
