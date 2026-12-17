@@ -1,6 +1,6 @@
 {
-  "version": "1.7.6",
-  "download_url": "https://github.com/leeminju/MIN-DO/releases/download/v1.7.6/MINDO.exe",
-  "release_notes": "## 🚀 MIN:DO v1.7.6\r\n\r\n더욱 빠르고 안정적인 자동 업데이트를 위한 개선입니다.\r\n\r\n### ⚡ 주요 개선 사항\r\n- 자동 업데이트 확인 주기 단축(10분 → 30초)\r\n- 전용 버전 확인 서버 구축\r\n- 서버 접속 실패 시 GitHub 대체 조회\r\n- 업데이트 확인 및 배포 자동화\r\n\r\n### 🛡️ 기존 기능 유지\r\n- 자동·수동 백업 및 데이터 복구\r\n- 목록별 삭제 및 개별 삭제\r\n- Windows 자동 실행 설정\r\n- 기존 할 일, 메모 및 사용자 설정 유지\r\n\r\n### 📥 설치 및 업데이트\r\n- 기존 사용자: 프로그램 내 자동 업데이트 이용\r\n- 신규 사용자: 하단 Assets에서 `MINDO.exe` 다운로드 후 실행\r\n\r\n---\r\n\r\n오늘의 할 일, 가볍게 관리하다.",
+  "version": "1.7.7",
+  "download_url": "https://github.com/leeminju/MIN-DO/releases/download/v1.7.7/MINDO.exe",
+  "release_notes": "## 🎉 MIN:DO v1.7.7 업데이트\r\n\r\n### 🎨 사용자 맞춤 화면 설정\r\n- 글자 크기 및 버튼 크기 조절\r\n- 줄 간격 및 화면 여백 조절\r\n\r\n### 📋 업무 관리 기능 개선\r\n- 진행상태 카테고리 사용자 지정\r\n- ☆ 중요문서 분류 기능\r\n- 업무 지시자 등록 및 지시자별 조회\r\n\r\n### 📖 단계별 사용법 안내\r\n- 최초 실행 및 업데이트 시 튜토리얼 제공\r\n- 삭제, 색상 변경, 고정, 접기, 상세 메모 등 사용법 안내\r\n- 튜토리얼 다시 보기 및 안내 숨김 기능\r\n\r\n### 🔍 검색 기능 개선\r\n- 한글 검색어 입력 오류 수정\r\n- 검색 활성화 시 돋보기 버튼 강조\r\n- 검색어 입력 및 커서 유지 개선\r\n\r\n### ⚙️ 자동 업데이트 개선\r\n- 업데이트 팝업 글자 잘림 개선\r\n- 업데이트 안내 마크다운 서식 적용\r\n- Vercel 장애 대응 및 업데이트 진단 기능 개선\r\n\r\n기존 할 일, 메모 및 사용자 설정은 유지됩니다.",
   "mandatory": false
 }
